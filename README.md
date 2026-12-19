@@ -18,17 +18,17 @@
 
 <br>
 
-### 👨‍💻 About Me
-
-- 🌱 **Currently Building & Learning:** Full-stack web applications with **React, Vue 3, Next.js, and Spring Boot**
-- 👯 **Open to Collaborate On:** Full-Stack Web Applications, Backend APIs, and Systems Projects
-- 🎯 **Career Focus:** Seeking **Entry-Level Software Developer** opportunities
-- 🎓 **Education:** Mapúa University
+###  About Me
+-  **Fresh Graduate:** Graduated in Mapua University in Bachelor Science in Information Technology**
+-  **Currently Building & Learning:** Full-stack web applications with **React, Vue 3, Next.js, and Spring Boot**
+-  **Open to Collaborate On:** Full-Stack Web Applications, Backend APIs, and Systems Projects
+-  **Career Focus:** Seeking **Entry-Level Software Developer** opportunities
+-  **Education:** Mapúa University
 
 
 <br>
 
-### 🌐 Connect With Me
+###  Connect With Me
 
 <div align="center">
 
@@ -42,7 +42,7 @@
 
 
 
-### 🛠️ Tech Stack & Tools
+###  Tech Stack & Tools
 
 <div align="center">
 
@@ -71,7 +71,7 @@
 </div>
 
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 <table>
   <tr>
@@ -79,19 +79,19 @@
       <h3>HRTrack Employee Management System</h3>
       <p>Full-stack CRUD web application featuring responsive UI components and real-time cloud persistence.</p>
       <p><strong>Stack:</strong> Vue 3, Vite, Node.js, Express, Firebase</p>
-      <a href="https://github.com/IanBornas/Crud-Project-with-Vue-Node-Express"><strong>📂 Source</strong></a>
+      <a href="https://github.com/IanBornas/Crud-Project-with-Vue-Node-Express"><strong> Source</strong></a>
     </td>
     <td width="33%" valign="top">
       <h3> ChatBot</h3>
       <p>Interactive conversational application designed to automate user queries and streamline real-time responses.</p>
       <p><strong>Stack:</strong> JavaScript / Python, APIs</p>
-      <a href="https://github.com/IanBornas/ChatBot"><strong>📂 Source Code</strong></a>
+      <a href="https://github.com/IanBornas/ChatBot"><strong> Source Code</strong></a>
     </td>
     <td width="33%" valign="top">
-      <h3>🌐 Home Network Simulation</h3>
+      <h3> Home Network Simulation</h3>
       <p>End-to-end network topology simulating ISP modem routing, VLAN segmentation, switchports, and LAN connectivity.</p>
       <p><strong>Stack:</strong> Cisco Packet Tracer, TCP/IP, VLANs</p>
-      <a href="https://github.com/IanBornas/home-network-simulation"><strong>📂 Source Code</strong></a>
+      <a href="https://github.com/IanBornas/home-network-simulation"><strong> Source Code</strong></a>
     </td>
   </tr>
 </table>
